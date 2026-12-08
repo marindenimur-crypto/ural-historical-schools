@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Учебный проект об исторических школах России и уральской исторической науке.">
+  <title>Исторические школы России — уральский контекст</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline"><span>УЧЕБНЫЙ ИССЛЕДОВАТЕЛЬСКИЙ ПРОЕКТ</span><span>ИСТОРИОГРАФИЯ · РОССИЯ · УРАЛ</span></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="На главную">
+      <span class="brand-mark">И</span>
+      <span><b>Исторические школы России</b><small>Уральский контекст</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню" aria-expanded="false">☰</button>
+    <nav id="mainNav">
+      <a href="#about">О проекте</a>
+      <a href="#schools">Школы и направления</a>
+      <a href="#ural">Урал</a>
+      <a href="#people">Исследователи</a>
+      <a href="#timeline">Хронология</a>
+      <a href="#sources">Источники</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="eyebrow">ИСТОРИЯ ИСТОРИЧЕСКОЙ НАУКИ</p>
+        <h1>Как формируется<br><em>историческое знание</em></h1>
+        <p class="hero-lead">Российские историографические традиции и научные направления на примере Урала — региона с собственной исследовательской историей.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#schools">Исследовать школы <span>↘</span></a>
+          <a class="text-link light-link" href="#sources">Перейти к литературе</a>
+        </div>
+      </div>
+      <div class="hero-note">
+        <span class="note-number">01 / 05</span>
+        <div class="note-rule"></div>
+        <p>Не только события прошлого, но и то, <strong>как историки их изучали и объясняли.</strong></p>
+      </div>
+      <div class="hero-stamp">ИСТОРИЯ<br>НАУКИ</div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker">01 — О ПРОЕКТЕ</div>
+      <div class="intro-grid">
+        <h2>История — это ещё и<br><em>история её изучения.</em></h2>
+        <div class="intro-copy">
+          <p>Историческая школа — это не просто группа учёных, работающих в одном университете. Обычно речь идёт о научной преемственности, общих исследовательских вопросах и подходах, признанном лидере или круге наставников, а также о подготовке новых поколений исследователей.</p>
+          <p>В этом проекте общероссийские направления исторической мысли рассматриваются вместе с региональными исследовательскими традициями Урала. Такой подход помогает увидеть, как общие методы исторической науки применяются к истории конкретного региона.</p>
+          <div class="note-box"><b>Важно:</b> понятия «историографическая школа», «научное направление» и «научный центр» не тождественны. Поэтому региональные примеры ниже обозначены осторожно: там, где статус самостоятельной школы требует дополнительного доказательства, используется термин «исследовательская традиция».</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dark-section" id="schools">
+      <div class="section-wrap">
+        <div class="section-kicker pale">02 — РОССИЙСКИЕ ТРАДИЦИИ</div>
+        <div class="section-heading">
+          <h2>Подходы, которые<br><em>изменили историографию</em></h2>
+          <p>Краткий обзор влиятельных направлений российской исторической мысли. Это не исчерпывающий перечень и не рейтинг школ.</p>
+        </div>
+        <div class="school-grid">
+          <article class="school-card">
+            <span class="card-index">А / XIX ВЕК</span>
+            <div class="card-symbol">⌂</div>
+            <h3>Государственная школа</h3>
+            <p>Рассматривала государство и политические институты как важнейшие факторы исторического развития России. Большое внимание уделялось возникновению государства, праву и общественным отношениям.</p>
+            <div class="people-line"><b>Представители</b><span>С. М. Соловьёв · К. Д. Кавелин · Б. Н. Чичерин</span></div>
+            <button class="details-button" data-modal="state">Подробнее <span>↗</span></button>
+          </article>
+          <article class="school-card">
+            <span class="card-index">Б / XIX — НАЧАЛО XX ВЕКА</span>
+            <div class="card-symbol">⌁</div>
+            <h3>Историко-культурный подход</h3>
+            <p>Старался объяснять исторический процесс через взаимодействие географии, хозяйства, культуры, социальных групп и особенностей исторического развития.</p>
+            <div class="people-line"><b>Представители</b><span>В. О. Ключевский · П. Н. Милюков</span></div>
+            <button class="details-button" data-modal="culture">Подробнее <span>↗</span></button>
+          </article>
+          <article class="school-card">
+            <span class="card-index">В / XX ВЕК</span>
+            <div class="card-symbol">▤</div>
+            <h3>Марксистская историография</h3>
+            <p>В центре анализа находились способы производства, классовые отношения, социально-экономические структуры и закономерности исторических изменений. В советский период этот подход стал официально доминирующим.</p>
+            <div class="people-line"><b>Представители</b><span>М. Н. Покровский · Б. Д. Греков</span></div>
+            <button class="details-button" data-modal="marx">Подробнее <span>↗</span></button>
+          </article>
+        </div>
+        <p class="small-disclaimer">Историки могли сочетать разные методы; перечисление не означает, что все названные учёные принадлежали к одной формальной организации.</p>
+      </div>
+    </section>
+
+    <section class="ural-section section-wrap" id="ural">
+      <div class="section-kicker">03 — РЕГИОНАЛЬНЫЙ ФОКУС</div>
+      <div class="section-heading">
+        <h2>Урал как пространство<br><em>исторического исследования</em></h2>
+        <p>Региональная история стала развиваться на стыке университетской науки, археологии, краеведения и академических исследований.</p>
+      </div>
+      <div class="ural-feature">
+        <div class="ural-feature-text">
+          <span class="pill">ЕКАТЕРИНБУРГ · АКАДЕМИЧЕСКАЯ НАУКА</span>
+          <h3>Уральская историческая наука</h3>
+          <p>Важную роль в её развитии сыграли университетские кафедры, научные общества и академические учреждения. Одним из ключевых центров стал Институт истории и археологии Уральского отделения РАН, созданный в 1988 году.</p>
+          <p>Исследования охватывают историю индустриального развития, модернизационные процессы, социальную и политическую историю, историческую память, археологию и историографию.</p>
+          <a class="inline-link" href="https://iia.uran.ru/" target="_blank" rel="noopener">Институт истории и археологии УрО РАН ↗</a>
+        </div>
+        <div class="ural-quote">
+          <span class="quote-mark">“</span>
+          <p>Региональная история позволяет увидеть общие процессы через конкретный исторический опыт территории.</p>
+          <span class="quote-caption">ИССЛЕДОВАТЕЛЬСКИЙ ПРИНЦИП</span>
+        </div>
+      </div>
+
+      <div class="tradition-list">
+        <article class="tradition">
+          <div class="tradition-number">01</div>
+          <div>
+            <h3>Уральская историографическая традиция</h3>
+            <p>Изучает, как формировалась историческая наука в регионе, какие темы становились центральными, как складывались научные связи и преемственность поколений историков.</p>
+            <span class="tag">Историография · методология</span>
+          </div>
+          <div class="tradition-ref">Ключевые авторы: В. Д. Камынин, Е. А. Цыпина, С. П. Постников</div>
+        </article>
+        <article class="tradition">
+          <div class="tradition-number">02</div>
+          <div>
+            <h3>Пермская археологическая традиция</h3>
+            <p>Связана с изучением древнего и средневекового населения Прикамья, археологических памятников, материальной культуры и исторической динамики поселений.</p>
+            <span class="tag">Археология · материальная культура</span>
+          </div>
+          <div class="tradition-ref">Важная фигура: О. Н. Бадер; исследовательница школы: О. М. Мельникова</div>
+        </article>
+        <article class="tradition">
+          <div class="tradition-number">03</div>
+          <div>
+            <h3>Исследования социально-экономической истории Урала</h3>
+            <p>Изучают промышленное развитие, горнозаводскую систему, население, трудовые отношения, демографические и модернизационные процессы.</p>
+            <span class="tag">Экономическая · социальная история</span>
+          </div>
+          <div class="tradition-ref">Среди исследователей: В. В. Алексеев, И. В. Побережников, Г. Е. Корнилов</div>
+        </article>
+      </div>
+    </section>
+
+    <section class="people-section" id="people">
+      <div class="section-wrap">
+        <div class="section-kicker pale">04 — ПЕРСОНАЛИИ</div>
+        <div class="section-heading">
+          <h2>Исследователи<br><em>и их вклад</em></h2>
+          <p>Несколько учёных, чьи работы помогают раскрыть общероссийскую и региональную историю исторической науки.</p>
+        </div>
+        <div class="people-grid">
+          <article class="person-card">
+            <div class="person-monogram">ВА</div>
+            <div class="person-meta">АКАДЕМИЧЕСКАЯ ИСТОРИЯ УРАЛА</div>
+            <h3>Владимир Васильевич Алексеев</h3>
+            <p>Историк, академик РАН, один из организаторов Института истории и археологии УрО РАН. Работы связаны с историей Урала, историей науки и социальными процессами.</p>
+            <span class="person-role">Научная организация · региональная история</span>
+          </article>
+          <article class="person-card">
+            <div class="person-monogram">ВДК</div>
+            <div class="person-meta">ИСТОРИОГРАФИЯ</div>
+            <h3>Владимир Дмитриевич Камынин</h3>
+            <p>Исследователь истории исторической науки и историографии. Вместе с Е. А. Цыпиной опубликовал работу об уральской историографической школе.</p>
+            <span class="person-role">Историография · методология</span>
+          </article>
+          <article class="person-card">
+            <div class="person-monogram">ОНБ</div>
+            <div class="person-meta">АРХЕОЛОГИЯ</div>
+            <h3>Отто Николаевич Бадер</h3>
+            <p>Археолог, исследовавший памятники Прикамья и других территорий. Его деятельность стала основой для формирования исследовательской традиции в пермской археологии.</p>
+            <span class="person-role">Археология · древняя история</span>
+          </article>
+          <article class="person-card">
+            <div class="person-monogram">ИВП</div>
+            <div class="person-meta">МОДЕРНИЗАЦИЯ</div>
+            <h3>Игорь Владимирович Побережников</h3>
+            <p>Исследователь модернизационных процессов, перехода от традиционного к индустриальному обществу и региональных аспектов исторического развития.</p>
+            <span class="person-role">Социально-экономическая история</span>
+          </article>
+          <article class="person-card">
+            <div class="person-monogram">ННК</div>
+            <div class="person-meta">АРХЕОЛОГИЯ ПРИКАМЬЯ</div>
+            <h3>Наталья Борисовна Крыласова</h3>
+            <p>Исследовательница археологии и материальной культуры средневекового Предуралья. Её работы помогают реконструировать повседневную жизнь населения региона.</p>
+            <span class="person-role">Археология · средневековая повседневность</span>
+          </article>
+          <article class="person-card">
+            <div class="person-monogram">СПП</div>
+            <div class="person-meta">РЕГИОНАЛЬНАЯ ИСТОРИЯ</div>
+            <h3>Сергей Павлович Постников</h3>
+            <p>Автор работ о состоянии, достижениях и перспективах исторической науки Урала, а также исследований по региональной истории.</p>
+            <span class="person-role">Историография · история Урала</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="timeline-section section-wrap" id="timeline">
+      <div class="section-kicker">05 — ХРОНОЛОГИЯ</div>
+      <div class="section-heading">
+        <h2>Вехи развития<br><em>исторической науки</em></h2>
+        <p>Условная шкала: даты обозначают важные этапы, а не единую непрерывную линию развития всех школ.</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><span class="time-date">XIX век</span><div><h3>Становление профессиональной историографии</h3><p>Развиваются университетская историческая наука, источниковедение и крупные концепции российской истории.</p></div></div>
+        <div class="timeline-item"><span class="time-date">Конец XIX — начало XX века</span><div><h3>Расширение методологических подходов</h3><p>Усиливается внимание к социально-экономическим, культурным и региональным факторам исторического процесса.</p></div></div>
+        <div class="timeline-item"><span class="time-date">Советский период</span><div><h3>Институционализация исторических исследований</h3><p>Формируются академические институты и университетские коллективы; марксистская методология занимает доминирующее положение в официальной науке.</p></div></div>
+        <div class="timeline-item"><span class="time-date">1988</span><div><h3>Создание Института истории и археологии УрО РАН</h3><p>Возникает важный академический центр исследования истории и археологии Урала.</p></div></div>
+        <div class="timeline-item"><span class="time-date">1990-е — XXI век</span><div><h3>Методологическое разнообразие</h3><p>Расширяется тематика исследований, развиваются новые подходы к региональной истории, исторической памяти и междисциплинарным исследованиям.</p></div></div>
+      </div>
+    </section>
+
+    <section class="sources-section" id="sources">
+      <div class="section-wrap">
+        <div class="section-kicker pale">06 — БИБЛИОГРАФИЯ</div>
+        <div class="section-heading">
+          <h2>Литература<br><em>для дальнейшего изучения</em></h2>
+          <p>Базовые публикации, на которые можно опереться при подготовке письменной части. Перед сдачей проекта сверьте выходные данные по каталогу библиотеки.</p>
+        </div>
+        <div class="source-tools">
+          <label class="search-label" for="sourceSearch">Поиск по библиографии</label>
+          <input id="sourceSearch" type="search" placeholder="Например, Камынин или археология…">
+          <span id="sourceCount" aria-live="polite"></span>
+        </div>
+        <div class="source-list" id="sourceList">
+          <article class="source-item"><span class="source-type">МОНОГРАФИЯ / СПРАВОЧНИК</span><p>Историки Урала XVIII–XX вв. / гл. ред. В. В. Алексеев. — Екатеринбург: УрО РАН, 2003.</p><small>Биографические сведения об уральских историках и их научных работах.</small></article>
+          <article class="source-item"><span class="source-type">СТАТЬЯ</span><p>Панькин И. Д. Научные школы в уральской историографии // Вопросы теории и практики. — 2012. — № 11-1.</p><small>Непосредственно посвящена научным школам и историографическим традициям Урала.</small></article>
+          <article class="source-item"><span class="source-type">СТАТЬЯ</span><p>Камынин В. Д., Цыпина Е. А. Уральская историографическая школа // Известия Уральского государственного университета. — 2004. — Вып. 15, № 29. — С. 67–75.</p><small>Материал о формировании и особенностях уральской историографической школы.</small></article>
+          <article class="source-item"><span class="source-type">СТАТЬЯ</span><p>Постников С. П. Историческая наука Урала в начале XXI в.: достижения, проблемы, перспективы.</p><small>Обзор состояния и направлений региональной исторической науки.</small></article>
+          <article class="source-item"><span class="source-type">МОНОГРАФИЯ</span><p>Мельникова О. М. Пермская научная археологическая школа О. Н. Бадера (1946–1955). — Ижевск: Удмуртский государственный университет, 2003.</p><small>Кейс для изучения конкретной археологической исследовательской школы.</small></article>
+          <article class="source-item"><span class="source-type">МОНОГРАФИЯ</span><p>Камынин В. Д. Личностный фактор в исторической науке (историографические портреты). — 2012.</p><small>Для анализа роли учёного и научной преемственности.</small></article>
+          <article class="source-item"><span class="source-type">МОНОГРАФИЯ</span><p>Крыласова Н. Б. Археология повседневности: материальная культура средневекового Предуралья. — Пермь, 2007.</p><small>Пример исследований материальной культуры и повседневности средневекового населения.</small></article>
+          <article class="source-item"><span class="source-type">МОНОГРАФИЯ</span><p>Оборин В. А. Заселение и освоение Урала в конце XI — начале XVII века. — Иркутск, 1990.</p><small>Региональный исторический контекст и освоение Урала.</small></article>
+          <article class="source-item"><span class="source-type">МОНОГРАФИЯ</span><p>Семенов О. В. Становление и эволюция системы местного управления на Урале во второй половине XV — первой половине XVII в. — Екатеринбург, 2006.</p><small>Пример исследования региональной административной истории.</small></article>
+          <article class="source-item"><span class="source-type">КЛАССИЧЕСКИЙ ТРУД</span><p>Ключевский В. О. Курс русской истории.</p><small>Для знакомства с классической российской историографией.</small></article>
+          <article class="source-item"><span class="source-type">КЛАССИЧЕСКИЙ ТРУД</span><p>Соловьёв С. М. История России с древнейших времён.</p><small>Для понимания государственной традиции в изучении российской истории.</small></article>
+          <article class="source-item"><span class="source-type">КЛАССИЧЕСКИЙ ТРУД</span><p>Рыбаков Б. А. Ремесло Древней Руси. — М.: Издательство АН СССР, 1948.</p><small>Пример советского исследования социально-экономической истории.</small></article>
+        </div>
+        <div class="source-links">
+          <a href="https://elar.urfu.ru/" target="_blank" rel="noopener">Электронный архив УрФУ ↗</a>
+          <a href="https://iia.uran.ru/" target="_blank" rel="noopener">Институт истории и археологии УрО РАН ↗</a>
+          <a href="https://cyberleninka.ru/" target="_blank" rel="noopener">КиберЛенинка ↗</a>
+          <a href="https://www.elibrary.ru/" target="_blank" rel="noopener">eLIBRARY ↗</a>
+        </div>
+        <p class="bibliography-note">Примечание: библиография — рабочая подборка. Для окончательного списка литературы необходимо проверить полные выходные данные, номера страниц и доступность публикаций по библиотечным каталогам и самим изданиям.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand"><span class="brand-mark">И</span><span><b>Исторические школы России</b><small>Уральский контекст</small></span></div>
+    <p>Учебный проект · История исторической науки</p>
+    <a href="#home">Наверх ↑</a>
+  </footer>
+
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="modalClose" aria-label="Закрыть">×</button>
+      <span class="modal-kicker">КРАТКАЯ СПРАВКА</span>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
